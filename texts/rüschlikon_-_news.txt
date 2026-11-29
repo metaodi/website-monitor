@@ -8,7 +8,6 @@
 14.10.2026
 15.11.2026
 16.11.2026
-18.09.2026
 18.11.2026
 21.10.2026
 22.09.2026
@@ -16,7 +15,9 @@
 26.10.2026
 27.09.2026
 27.11.2026
+29.11.2026
 Abstimmungs- und Wahlresultate vom 27. September 2026
+Abstimmungsresultate vom 29. November 2026
 Baustelleninformation Bahnhof Nord/Süd: Update Nachtarbeiten sowie Vollsperrung Bahnhofstrasse/Bahnhofplatz
 Baustelleninformation: Update zur aktuellen Vollsperrung Bahnhofstrasse/Bahnhofplatz
 Chilbi Rüschlikon 2026
@@ -37,4 +38,3 @@ Rüschlikon ruft Arbeitsgruppe Sport ins Leben
 Rüschlikon startet Vergabe der Mietwohnungen in «Bahnhof Süd»
 Rüschlikon unterstützt bei der energetischen Modernisierung
 Solarstrom von Rüschlikon für Rüschlikon: Gemeinde schafft eine lokale Elektrizitätsgemeinschaft
-Sprechstunde des Gemeindepräsidenten
