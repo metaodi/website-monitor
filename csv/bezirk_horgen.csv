@@ -4,9 +4,9 @@ Bezirk.ch,yes,0,https://www.bezirk.ch/,"article h2, article .text-secondary",dyn
 Energiestadt,yes,0,https://www.energiestadt.ch/,.es-card,static,no,4d375b70e349511c503d64a2a9e3ada23ca44b761e43c459d648516a79d73e8a
 "EVP Bezirk Horgen",yes,0,https://www.evpzh.ch/sektionen/bezirksparteien/bezirk-horgen,.frame,static,no,421b9d91d7b8d704e30ec6191ded49b4a831e725257b09dde110440122653bb2
 "EVP Kanton Zürich",yes,0,https://www.evpzh.ch/aktuell/news,.article,static,no,8a682bee8dd58e8d233c13626bc2ee685f3f80206d1d0b729abccb9edc311b43
-"FDP Bezirk Horgen",yes,0,https://www.fdp-bezirkhorgen.ch/willkommen,.article,static,yes,ca6595553d72473dd32e9fe372022f6fa3cf15f9fe89f940fff7d44b3fceb6c9
+"FDP Bezirk Horgen",yes,1,https://www.fdp-bezirkhorgen.ch/willkommen,.article,static,yes,ca6595553d72473dd32e9fe372022f6fa3cf15f9fe89f940fff7d44b3fceb6c9
 "Gewerkschaftsbund des Kantons Zürich",yes,0,https://www.gbkz.ch/,.news-list,static,no,1196e25b5276ef047b8fc1f4c1854804a827a7f3a4c8e041d880550259081429
-"GLP Bezirk Horgen",yes,2,https://bezirkhorgen.grunliberale.ch/aktuelles/medienmitteilungen/,.jet-listing-grid__item,static,yes,1530c6ee3ab9b6003afb935a4c1fe886b5900e548cbbd7f2816ace42ce131442
+"GLP Bezirk Horgen",yes,0,https://bezirkhorgen.grunliberale.ch/aktuelles/medienmitteilungen/,.jet-listing-grid__item,static,yes,537f5d8f1b8efe9f8d29b4f94ec91e5c9e4a65fc6c04859074630343c39fed11
 "Grüne Bezirk Horgen",yes,0,https://gruene-bezirk-horgen.ch/,article,dynamic,no,bd7f6e2ea405da776281b24c5d768b4e9a94dcd5a3680d13d699b9bcadd0ffe8
 "Grüne Kanton Zürich",yes,0,https://gruene-zh.ch,article,dynamic,no,7b93a7b0f90acec9aaafc92468558fe7c885cd8dedeba6b4c16dfddf22ad2459
 "HEV Kanton Zürich",yes,0,https://www.hev-zh.ch/,.article-listing,static,no,32bf663826747dc26ba65538e801a4f04c52f0f39673cef625e39184b9661075
@@ -22,7 +22,7 @@ Unia,yes,0,https://unia.ch/de/aktuell/feed.xml,"",rss,no,b6faa513b071e05930b28ad
 VCS,yes,0,https://www.verkehrsclub.ch/medien,.teaser-card,static,no,445b990b1f55ec5f72db89679f8111d2645a07f23fa92858ad25244fe0aecbc2
 "Verband der Gemeindepräsidien",yes,0,https://www.gpvzh.ch/newsmedienmitteilungen,.icms-datatable-col-name,dynamic,no,42b1325ec6d49f53d430708154328b96d18803957d724687fa6734d7b2a709b5
 "VPOD Zürich",yes,0,https://zuerich.vpod.ch/news/,".news-article:nth-child(-n+10) h4",static,no,558a68fdf5dc877c14b343c32d02e81f5c152eb184ee1bd629a789e6996c8323
-VStA,yes,1,https://www.vsta.ch/,article,static,no,eb9b4840b0e87324fd853eddbad59cafeb40ce0921c0a5113acc92fc0c8b92f2
+VStA,yes,0,https://www.vsta.ch/,article,static,no,eb9b4840b0e87324fd853eddbad59cafeb40ce0921c0a5113acc92fc0c8b92f2
 "Wahlarchiv Kanton Zürich",yes,0,https://www.zh.ch/de/politik-staat/wahlen-abstimmungen/wahlarchiv.zhweb-noredirect.zhweb-cache.html?keywords=wahlarchiv&filtered=false#-1409497996,body,static,no,13f9296fd81b0f0536d47ce0e180169249c9c505ad2c7dd8b47cb2a5109f13a2
 "Zimmerberg Online",no,1,https://zimmerberg.online/feed/,"",rss,no,ae0b72163fca6101c5b5b7cb1ee5a1868db4b1adfa2163f691670f6592228b8b
 "ZPZ Agenda",yes,0,https://www.zpz.ch/aktuell/agenda,"main section p",static,no,f21c8169413ab613b2bbaf365f3d1ccd9460dec2a1c1bac04ad8cdfc9cc98b29
