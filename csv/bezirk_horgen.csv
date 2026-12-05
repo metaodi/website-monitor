@@ -1,19 +1,19 @@
 label,active,error_count,url,selector,type,proxy,hash
 "AL Zürich",yes,0,https://al-zh.ch/blog/,.post,static,no,4e069d186780ca9c4b9d78a99a4ae5871b52c0536e2e89fe3ee96035bcde39cb
-Bezirk.ch,yes,0,https://www.bezirk.ch/,"article h2, article .text-secondary",dynamic,no,b9bf5680e478db4b7d9d2d7c28a0a9dabadcd37b7e4995bd8fa4855312718f47
+Bezirk.ch,yes,0,https://www.bezirk.ch/,"article h2, article .text-secondary",dynamic,no,c80f6d048c153dd1d03d24e0b3816fbacdcaf1ec33097d272cc620267b474179
 Energiestadt,yes,0,https://www.energiestadt.ch/,.es-card,static,no,4d375b70e349511c503d64a2a9e3ada23ca44b761e43c459d648516a79d73e8a
 "EVP Bezirk Horgen",yes,0,https://www.evpzh.ch/sektionen/bezirksparteien/bezirk-horgen,.frame,static,no,421b9d91d7b8d704e30ec6191ded49b4a831e725257b09dde110440122653bb2
 "EVP Kanton Zürich",yes,0,https://www.evpzh.ch/aktuell/news,.article,static,no,8a682bee8dd58e8d233c13626bc2ee685f3f80206d1d0b729abccb9edc311b43
-"FDP Bezirk Horgen",yes,3,https://www.fdp-bezirkhorgen.ch/willkommen,.article,static,yes,ca6595553d72473dd32e9fe372022f6fa3cf15f9fe89f940fff7d44b3fceb6c9
+"FDP Bezirk Horgen",yes,0,https://www.fdp-bezirkhorgen.ch/willkommen,.article,static,yes,ca6595553d72473dd32e9fe372022f6fa3cf15f9fe89f940fff7d44b3fceb6c9
 "Gewerkschaftsbund des Kantons Zürich",yes,0,https://www.gbkz.ch/,.news-list,static,no,1196e25b5276ef047b8fc1f4c1854804a827a7f3a4c8e041d880550259081429
-"GLP Bezirk Horgen",yes,0,https://bezirkhorgen.grunliberale.ch/aktuelles/medienmitteilungen/,.jet-listing-grid__item,static,yes,537f5d8f1b8efe9f8d29b4f94ec91e5c9e4a65fc6c04859074630343c39fed11
+"GLP Bezirk Horgen",yes,1,https://bezirkhorgen.grunliberale.ch/aktuelles/medienmitteilungen/,.jet-listing-grid__item,static,yes,537f5d8f1b8efe9f8d29b4f94ec91e5c9e4a65fc6c04859074630343c39fed11
 "Grüne Bezirk Horgen",yes,0,https://gruene-bezirk-horgen.ch/,article,dynamic,no,bd7f6e2ea405da776281b24c5d768b4e9a94dcd5a3680d13d699b9bcadd0ffe8
 "Grüne Kanton Zürich",yes,0,https://gruene-zh.ch,article,dynamic,no,15a8d90046f44dc63e2630e381dd99a427a57b022522fcb659dd467bc7c9cbd5
 "HEV Kanton Zürich",yes,0,https://www.hev-zh.ch/,.article-listing,static,no,32bf663826747dc26ba65538e801a4f04c52f0f39673cef625e39184b9661075
 "Mitte Bezirk Horgen",yes,0,https://zh.die-mitte.ch/bezirk-horgen/,.content,static,yes,373677a394a2e8ab871658874192b2564e59b8664ee7b15cd8a0dac9fbc80a14
 "SP Bezirk Horgen",yes,0,https://sp-bezirk-horgen.ch/aktuelles/,article,stealth,yes,55b3176a03f1ad92adbc2e131a0e7c57e035339d11a412698105a8c8f793a025
 "Städteverband (SSV)"," yes",13,https://staedteverband.ch/,.entry-detail-link,static,no,b7dab62b4b85b9012d573b1dec7437601f5769eb02b3f7860da0e1b3379afa2b
-"SVP Bezirk Horgen",yes,1,https://svp-bezirk-horgen.ch/,article,static,yes,ca27afa35004048af12b6cf5a57467d602dbb9de5ca224f10f0bbc28acf64973
+"SVP Bezirk Horgen",yes,2,https://svp-bezirk-horgen.ch/,article,static,yes,ca27afa35004048af12b6cf5a57467d602dbb9de5ca224f10f0bbc28acf64973
 Syna,yes,0,https://syna.ch/zuerich-schaffhausen/zhsh-aktuell,"article .uk-h3, article [property='text']",static,yes,dc6d493496c5ed0a502cd43286050512c094ae3d0b5bc43d40378a8062d91064
 syndicom,yes,0,https://syndicom.ch/medienstelle/,.pressrelease,static,yes,94719cc1fed2276e7b027ff3fe5d85b8a21f83b89f0f04e3c1616ca27aeb3134
 "TCS Sektion Zürich",yes,0,https://www.tcs.ch/de/der-tcs/sektionen/zuerich/news.php,.listEntryObject-news,static,no,1c31fbb11f300195248a7eb40d1f6858ba0cbcecb44fc4d09139e9165f431dec
