@@ -1,7 +1,7 @@
 label,active,error_count,url,selector,type,proxy,hash
 "Bezirk.ch Liveticker Thalwil",no,7,https://www.bezirk.ch/ticker/thalwiler-gemeindewahlen,.scroll-mt-24,dynamic,no,26da7b9a9cd0db4b700e95e6103de32ac6bf9b9ceba42855b57f81e78cb98733
 "Bezirk.ch Thalwil",yes,0,https://www.bezirk.ch/thalwil,"article h2, article .text-secondary",dynamic,no,2baf5ded2f8e2f91cc101cc69608830c8bd6fa8b35fc00a81852b0f3b28d479e
-"Digitales Amtsblatt Thalwil",yes,1,https://epublikation.ch/#!/search/publications?keyword=Thalwil&searchPeriod=LAST7DAYS,"div.app-content-center div.list-entry h2",dynamic,no,0ea6c70c0ef03e54b36d9e17daac1fba8b9fa58c90481414738d7e82a0ced12f
+"Digitales Amtsblatt Thalwil",yes,2,https://epublikation.ch/#!/search/publications?keyword=Thalwil&searchPeriod=LAST7DAYS,"div.app-content-center div.list-entry h2",dynamic,no,0ea6c70c0ef03e54b36d9e17daac1fba8b9fa58c90481414738d7e82a0ced12f
 "EVP Thalwil",yes,0,https://www.evp-thalwil.ch/aktuell,main,static,no,5f30f19934000a2e0bbd4f2dfd75ef324b7daa9f6c41477b5eae1f42bd3b048f
 "FDP Thalwil",yes,0,https://www.fdpthalwil.ch/aktuell/news,#main-content,static,yes,89203ced31a795ce3a3a204ff8f30f58505bb7c84d6df692f39c0c45c884e6e8
 "Freiwilliger Schulsport Thalwil",yes,0,https://www.freiwilligerschulsport.ch/thalwil/Events,body,static,yes,63ce91c6d4abf7fab5b67309d4ed4336432e809fe81774856ef537a33bc53f54
@@ -13,7 +13,7 @@ label,active,error_count,url,selector,type,proxy,hash
 "Mitte Thalwil",yes,0,https://thalwil.die-mitte.ch/,.content,static,yes,c63c7b1688fbb0a43397a3a60212e890f4adc332b1e4b07b162c889ae3ed52c6
 "Museum Thalwil",yes,0,https://www.museumthalwil.ch/veranstaltungskalender/,.uk-container,static,no,5a05754a7267850eb4337390445d06d35d62f9d3fbc99b3b3621f35b8f06d854
 "Pfadi Thala Wölfli Walhalla",yes,0,https://pfadi-thala.ch/gruppen/woelfli-walhalla/,.elementor-widget-jet-listing-dynamic-field,static,no,d2efb37377b00bffacfc8168bbb6fc2cd832849d06de561e8a5031c608c6fe62
-"SP Thalwil",yes,4,https://spthalwil.ch/aktuelles/,article,stealth,yes,7f36e801f78aafbef5396578fc268f9070358ca5c9363975e77115c5f92580ff
+"SP Thalwil",yes,0,https://spthalwil.ch/aktuelles/,article,stealth,yes,7f36e801f78aafbef5396578fc268f9070358ca5c9363975e77115c5f92580ff
 "SVP Thalwil",yes,0,https://www.svp-thalwil.ch/,.articlePreviewSmall,static,no,1ebfb34fe391f7a124eb8b7f1bc40cc5edfe40a0d00b5fef49281cba9647b1da
 "Thalwil informiert",yes,0,https://www.thalwil.ch/aktuellesinformationen,"#informationList_wrapper tr",dynamic,no,d03eb773dff8accd523f4b31c2c8125d1c67fdc31192f8079ec448d334a36580
 "Zimmerberg Online Thalwil",no,0,https://zimmerberg.online/rubrik/thalwil/feed/,"",rss,no,f5f6821c949a9e91b6fae61ba6907f4dd554aaddee36c939d53f20ab4c9b0312
