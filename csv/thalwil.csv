@@ -15,7 +15,7 @@ label,active,error_count,url,selector,type,proxy,hash
 "Pfadi Thala Wölfli Walhalla",yes,0,https://pfadi-thala.ch/gruppen/woelfli-walhalla/,.elementor-widget-jet-listing-dynamic-field,static,no,d2efb37377b00bffacfc8168bbb6fc2cd832849d06de561e8a5031c608c6fe62
 "SP Thalwil",yes,0,https://spthalwil.ch/aktuelles/,article,stealth,yes,7c806bce4f12b6a27d17d97802ae3d64e0cffb6c0bc399d534148b3968654d58
 "SVP Thalwil",yes,0,https://www.svp-thalwil.ch/,.articlePreviewSmall,static,no,1ebfb34fe391f7a124eb8b7f1bc40cc5edfe40a0d00b5fef49281cba9647b1da
-"Thalwil informiert",yes,0,https://www.thalwil.ch/aktuellesinformationen,"#informationList_wrapper tr",dynamic,no,3900d6a64d93f8bf225bedeb9dd6b177d2d350f24ddc36cde5567b4d8de17390
+"Thalwil informiert",yes,1,https://www.thalwil.ch/aktuellesinformationen,"#informationList_wrapper tr",dynamic,no,3900d6a64d93f8bf225bedeb9dd6b177d2d350f24ddc36cde5567b4d8de17390
 "Zimmerberg Online Thalwil",no,0,https://zimmerberg.online/rubrik/thalwil/feed/,"",rss,no,f5f6821c949a9e91b6fae61ba6907f4dd554aaddee36c939d53f20ab4c9b0312
 "ZPZ Agenda Thalwil",yes,0,https://www.zpz.ch/aktuell/agenda,"main section p",static,no,f21c8169413ab613b2bbaf365f3d1ccd9460dec2a1c1bac04ad8cdfc9cc98b29
 "ZPZ Amtliche Publikation Thalwil",yes,0,https://www.zpz.ch/beschluesse-und-publikationen/amtliche-publikationen-der-zpz,main,static,no,bbf00a9653e9f7c0a1c65a0b0950df289672ce08a13558a258fd43318be09263
