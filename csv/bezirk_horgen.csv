@@ -19,7 +19,7 @@ syndicom,yes,0,https://syndicom.ch/medienstelle/,.pressrelease,static,yes,816209
 "TCS Sektion Zürich",yes,0,https://www.tcs.ch/de/der-tcs/sektionen/zuerich/news.php,.listEntryObject-news,static,no,1c31fbb11f300195248a7eb40d1f6858ba0cbcecb44fc4d09139e9165f431dec
 Unia,yes,0,https://unia.ch/de/aktuell/feed.xml,"",rss,no,b6faa513b071e05930b28ad841241b20987ac2dab9e2e68425129ba19ac63625
 "Unternehmer-Vereinigung Bezirk Horgen",yes,0,https://www.uvh.ch/,.elementor-widget-theme-post-content,static,no,d185d13cb3d23f99d8882fbb816da01d4db1113d6ac5b23f6739d6b84178f4c4
-VCS,yes,0,https://www.verkehrsclub.ch/medien,.teaser-card,static,no,445b990b1f55ec5f72db89679f8111d2645a07f23fa92858ad25244fe0aecbc2
+VCS,yes,0,https://www.verkehrsclub.ch/medien,.teaser-card,static,no,3a70a91fdbb08d9931f9cc0e03227cca0927bfcc5b1df4f949dd4ea407585208
 "Verband der Gemeindepräsidien",yes,0,https://www.gpvzh.ch/newsmedienmitteilungen,.icms-datatable-col-name,dynamic,no,42b1325ec6d49f53d430708154328b96d18803957d724687fa6734d7b2a709b5
 "VPOD Zürich",yes,0,https://zuerich.vpod.ch/news/,".news-article:nth-child(-n+10) h4",static,no,558a68fdf5dc877c14b343c32d02e81f5c152eb184ee1bd629a789e6996c8323
 VStA,yes,0,https://www.vsta.ch/,article,static,no,eb9b4840b0e87324fd853eddbad59cafeb40ce0921c0a5113acc92fc0c8b92f2
