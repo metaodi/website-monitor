@@ -3,7 +3,6 @@ Gerichtlicher Entscheid Terrana AG Rüschlikon gegen Aymen Yahyaoui
 Konkurspublikation/Schuldenruf SIMPLE.DIGITAL AG
 Mutation Agosti Green Energy Holding AG, Baar
 Mutation B. Zimmermann, Rüschlikon
-Mutation BATIVAG AG, Zürich
 Mutation BATIVAG Land AG, Zürich
 Mutation Bativag Projekte 1 AG, Zürich
 Mutation Bativag Projekte 10 AG, Zürich
@@ -17,8 +16,8 @@ Mutation Bativag Projekte 5 AG, Zürich
 Mutation Bativag Projekte 6 AG, Zürich
 Mutation Bativag Projekte 7 AG, Zürich
 Mutation Bativag Projekte 8 AG, Zürich
+Mutation Complementa AG, St. Gallen
 Mutation Evviva Polo St. Moritz AG, St. Moritz
-Mutation Ferguson Sourcing (Switzerland) AG, Baar, neu Ferguson Sourcing (Switzerland) GmbH
 Mutation GuardOS GmbH, Rüschlikon
 Mutation Heico Raggs AG, Zug
 Mutation IMMOVAG AG, Zürich
@@ -27,9 +26,8 @@ Mutation Morandi Selection AG, Lindau
 Mutation Pilatus Aircraft Service AG, Stans, neu Winkelried Real Estate AG, Zürich
 Mutation SGG Beteiligungsverwaltung AG, Zürich, neu Freienbach
 Mutation SIX Exfeed AG, Zürich
-Mutation Santhera Pharmaceuticals (Schweiz) AG, Pratteln
+Mutation SIX Swiss Exchange AG, Zürich
 Mutation Swiss Payment Association, Wallisellen, neu Zürich
-Mutation Verestate 1 AG, Zürich
 Mutation Verestate 2 AG, Zürich
 Mutation Verestate 3 AG, Zürich
 Mutation Verestate 4 AG, Zürich
@@ -41,4 +39,5 @@ Mutation Walser Consulting AG, Rüschlikon
 Mutation Walser Vorsorge AG, Rüschlikon
 Mutation develup GmbH, Rüschlikon
 Mutation solnex AG, Rüschlikon
+Neueintragung Behri's Werkstatt Bar GmbH, Würenlos
 Neueintragung Li Maor, Rüschlikon
