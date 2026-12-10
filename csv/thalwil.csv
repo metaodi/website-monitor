@@ -5,7 +5,7 @@ label,active,error_count,url,selector,type,proxy,hash
 "EVP Thalwil",yes,0,https://www.evp-thalwil.ch/aktuell,main,static,no,5f30f19934000a2e0bbd4f2dfd75ef324b7daa9f6c41477b5eae1f42bd3b048f
 "FDP Thalwil",yes,0,https://www.fdpthalwil.ch/aktuell/news,#main-content,static,yes,8bf5b5b6c4085fe28403f79c5449b256296dda54497f88580f86abb7dde95ba9
 "Freiwilliger Schulsport Thalwil",yes,0,https://www.freiwilligerschulsport.ch/thalwil/Events,body,static,yes,63ce91c6d4abf7fab5b67309d4ed4336432e809fe81774856ef537a33bc53f54
-"GLP Thalwil",yes,1,https://bezirkhorgen.grunliberale.ch/thalwil/news/,.jet-listing-grid__item,static,no,e073614f9000b99e8b4a0ff28c472096bb40c81424c8b5e9f3a28153e3cb9145
+"GLP Thalwil",yes,0,https://bezirkhorgen.grunliberale.ch/thalwil/news/,.jet-listing-grid__item,static,no,e073614f9000b99e8b4a0ff28c472096bb40c81424c8b5e9f3a28153e3cb9145
 "Grüne Thalwil",yes,0,https://gruene-thalwil.ch,article,dynamic,no,78ef90b886e7b87e92c887a5ade1bb06bbf582a5185691510a37223266ceb813
 "HEV TRO",yes,0,https://www.hev-tro.ch/,.article-listing,static,no,0cc835408293f04992b1c90628664f641aa60536f6d32c28c3532b727a078f2a
 "HGV Thalwil",yes,0,https://hgv-thalwil.ch/news/,.el-item,static,no,df08e56c05230ffa240b3c312c9b6a3d488c968a78255ea48b1aa305927e3de5
