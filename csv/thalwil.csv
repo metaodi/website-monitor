@@ -1,9 +1,9 @@
 label,active,error_count,url,selector,type,proxy,hash
 "Bezirk.ch Liveticker Thalwil",no,7,https://www.bezirk.ch/ticker/thalwiler-gemeindewahlen,.scroll-mt-24,dynamic,no,26da7b9a9cd0db4b700e95e6103de32ac6bf9b9ceba42855b57f81e78cb98733
-"Bezirk.ch Thalwil",yes,0,https://www.bezirk.ch/thalwil,"article h2, article .text-secondary",dynamic,no,4e689892d338f932a565e04368d77c7c19f3cdfd0da55fd896144ae51f7cffd7
-"Digitales Amtsblatt Thalwil",yes,0,https://epublikation.ch/#!/search/publications?keyword=Thalwil&searchPeriod=LAST7DAYS,"div.app-content-center div.list-entry h2",dynamic,no,b55a372437da961bae79bcd2cf68331ed9e53af5df95ec96e87f4c3c0c06cf28
-"EVP Thalwil",yes,0,https://www.evp-thalwil.ch/aktuell,main,static,no,5f30f19934000a2e0bbd4f2dfd75ef324b7daa9f6c41477b5eae1f42bd3b048f
-"FDP Thalwil",yes,0,https://www.fdpthalwil.ch/aktuell/news,#main-content,static,yes,8bf5b5b6c4085fe28403f79c5449b256296dda54497f88580f86abb7dde95ba9
+"Bezirk.ch Thalwil",yes,0,https://www.bezirk.ch/thalwil,"article h2, article .text-secondary",dynamic,no,94b96e18b30a4bc891fe77e55628d9780ea013965bf8f6687a025ccd90d2375c
+"Digitales Amtsblatt Thalwil",yes,0,https://epublikation.ch/#!/search/publications?keyword=Thalwil&searchPeriod=LAST7DAYS,"div.app-content-center div.list-entry h2",dynamic,no,aafa3a7e497674dc606f483d8d531d6a6864d6a00aea500a0d97d53e829bfa4b
+"EVP Thalwil",yes,0,https://www.evp-thalwil.ch/aktuell,main,static,no,cc7335e996c02cb8d30e230ab50381db96da10668f3dc8c5e576dfe424017c7f
+"FDP Thalwil",yes,0,https://www.fdpthalwil.ch/aktuell/news,#main-content,static,yes,d779bf72c1f352b8c0ba5873796d452bfebb4f036b1835a69dd88e49ba11e44e
 "Freiwilliger Schulsport Thalwil",yes,0,https://www.freiwilligerschulsport.ch/thalwil/Events,body,static,yes,63ce91c6d4abf7fab5b67309d4ed4336432e809fe81774856ef537a33bc53f54
 "GLP Thalwil",yes,0,https://bezirkhorgen.grunliberale.ch/thalwil/news/,.jet-listing-grid__item,static,no,e073614f9000b99e8b4a0ff28c472096bb40c81424c8b5e9f3a28153e3cb9145
 "Grüne Thalwil",yes,0,https://gruene-thalwil.ch,article,dynamic,no,78ef90b886e7b87e92c887a5ade1bb06bbf582a5185691510a37223266ceb813
