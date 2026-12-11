@@ -22,7 +22,7 @@ Unia,yes,0,https://unia.ch/de/aktuell/feed.xml,"",rss,no,fff870677515d8e81172ba2
 VCS,yes,0,https://www.verkehrsclub.ch/medien,.teaser-card,static,no,3a70a91fdbb08d9931f9cc0e03227cca0927bfcc5b1df4f949dd4ea407585208
 "Verband der Gemeindepräsidien",yes,0,https://www.gpvzh.ch/newsmedienmitteilungen,.icms-datatable-col-name,dynamic,no,42b1325ec6d49f53d430708154328b96d18803957d724687fa6734d7b2a709b5
 "VPOD Zürich",yes,0,https://zuerich.vpod.ch/news/,".news-article:nth-child(-n+10) h4",static,no,558a68fdf5dc877c14b343c32d02e81f5c152eb184ee1bd629a789e6996c8323
-VStA,yes,0,https://www.vsta.ch/,article,static,no,e4cb1019f6db96ac85dc12aa80c7fe08fd05206316c47f5ad594de6a40ddc2b2
+VStA,yes,1,https://www.vsta.ch/,article,static,no,e4cb1019f6db96ac85dc12aa80c7fe08fd05206316c47f5ad594de6a40ddc2b2
 "Wahlarchiv Kanton Zürich",yes,0,https://www.zh.ch/de/politik-staat/wahlen-abstimmungen/wahlarchiv.zhweb-noredirect.zhweb-cache.html?keywords=wahlarchiv&filtered=false#-1409497996,body,static,no,13f9296fd81b0f0536d47ce0e180169249c9c505ad2c7dd8b47cb2a5109f13a2
 "Zimmerberg Online",no,0,https://zimmerberg.online/feed/,"",rss,no,0c6528057eb9a5403cca891053d328199bc63bf366e172136ddfc95ace5c6ed6
 "ZPZ Agenda",yes,0,https://www.zpz.ch/aktuell/agenda,"main section p",static,no,f21c8169413ab613b2bbaf365f3d1ccd9460dec2a1c1bac04ad8cdfc9cc98b29
