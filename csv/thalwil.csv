@@ -20,5 +20,5 @@ label,active,error_count,url,selector,type,proxy,hash
 "ZPZ Agenda Thalwil",yes,0,https://www.zpz.ch/aktuell/agenda,"main section p",static,no,f21c8169413ab613b2bbaf365f3d1ccd9460dec2a1c1bac04ad8cdfc9cc98b29
 "ZPZ Amtliche Publikation Thalwil",yes,0,https://www.zpz.ch/beschluesse-und-publikationen/amtliche-publikationen-der-zpz,main,static,no,bbf00a9653e9f7c0a1c65a0b0950df289672ce08a13558a258fd43318be09263
 "ZPZ News Thalwil",yes,0,https://www.zpz.ch/news,.news-container,static,no,1fc6e718f184e486ca5e0d1bd89695d0caa86f6743c406e0225fc442764e1fd2
-"Ökopolis",yes,1,https://www.oekopolis.ch/,".lovecraft-widget-list li",static,no,6044b4fd62a3799610774420acd6ed0a28a6947d9cf8601ef1b7dcced8f4f8dd
+"Ökopolis",yes,0,https://www.oekopolis.ch/,".lovecraft-widget-list li",static,no,6044b4fd62a3799610774420acd6ed0a28a6947d9cf8601ef1b7dcced8f4f8dd
 "Ökopolis Veranstaltungen",yes,0,https://www.oekopolis.ch/veranstaltungen/,article,static,no,379871897f37b277b9417e32fe4dd0d296ad4a108ee2bebbec3960c5090d2cff
