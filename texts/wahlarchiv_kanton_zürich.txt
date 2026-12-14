@@ -72,7 +72,6 @@ Adresse
 Adresse konnte nicht kopiert werden
 Adresse kopieren
 Adresse wurde kopiert
-Aktiver Chat
 Alle anzeigen
 Amt für Statistik und Daten
 Amt für Statistik und Daten – Wahlen & Abstimmungen
@@ -316,5 +315,4 @@ wahlen@statistik.ji.zh.ch
 ©2026
                     Kanton Zürich
 Ältere Wahlen
-Öffnen
 Überprüfen Sie die Schreibweise der eingegebenen Wörter. Versuchen Sie andere Stichwörter. Versuchen Sie allgemeinere Stichwörter.
