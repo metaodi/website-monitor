@@ -1,9 +1,9 @@
 label,active,error_count,url,selector,type,proxy,hash
 "AL Zürich",yes,0,https://al-zh.ch/blog/,.post,static,no,4e069d186780ca9c4b9d78a99a4ae5871b52c0536e2e89fe3ee96035bcde39cb
-Bezirk.ch,yes,0,https://www.bezirk.ch/,"article h2, article .text-secondary",dynamic,no,a8505adb2798221b40132ed8081fa494c957d797f982475103eeee4cfff34913
+Bezirk.ch,yes,0,https://www.bezirk.ch/,"article h2, article .text-secondary",dynamic,no,3d07c47a396ec1f6960f19f4e996c953c6086b99812c4f2c171538ca1f0518fa
 Energiestadt,yes,0,https://www.energiestadt.ch/,.es-card,static,no,4d375b70e349511c503d64a2a9e3ada23ca44b761e43c459d648516a79d73e8a
 "EVP Bezirk Horgen",yes,0,https://www.evpzh.ch/sektionen/bezirksparteien/bezirk-horgen,.frame,static,no,421b9d91d7b8d704e30ec6191ded49b4a831e725257b09dde110440122653bb2
-"EVP Kanton Zürich",yes,0,https://www.evpzh.ch/aktuell/news,.article,static,no,8a682bee8dd58e8d233c13626bc2ee685f3f80206d1d0b729abccb9edc311b43
+"EVP Kanton Zürich",yes,0,https://www.evpzh.ch/aktuell/news,.article,static,no,de673d41b374a1358ccfc2d8c1dd391d29adcc4e4a4a36f0fc2e21519d22ea13
 "FDP Bezirk Horgen",yes,0,https://www.fdp-bezirkhorgen.ch/willkommen,.article,static,yes,ca6595553d72473dd32e9fe372022f6fa3cf15f9fe89f940fff7d44b3fceb6c9
 "Gewerkschaftsbund des Kantons Zürich",yes,0,https://www.gbkz.ch/,.news-list,static,no,623587cccec5a319f49d26e37609008cd58292c2902b545abe539d48262e399c
 "GLP Bezirk Horgen",yes,0,https://bezirkhorgen.grunliberale.ch/aktuelles/medienmitteilungen/,.jet-listing-grid__item,static,yes,8a58492683c29536512d43dad42d880d9e34f8ea607c8bd4322d597cec848822
