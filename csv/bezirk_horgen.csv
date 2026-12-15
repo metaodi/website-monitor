@@ -1,6 +1,6 @@
 label,active,error_count,url,selector,type,proxy,hash
 "AL Zürich",yes,0,https://al-zh.ch/blog/,.post,static,no,4e069d186780ca9c4b9d78a99a4ae5871b52c0536e2e89fe3ee96035bcde39cb
-Bezirk.ch,yes,0,https://www.bezirk.ch/,"article h2, article .text-secondary",dynamic,no,3d07c47a396ec1f6960f19f4e996c953c6086b99812c4f2c171538ca1f0518fa
+Bezirk.ch,yes,0,https://www.bezirk.ch/,"article h2, article .text-secondary",dynamic,no,8b44149025ac392042d62378479a5271766d47dbf5a06fa0f91d2d15e05401dd
 Energiestadt,yes,0,https://www.energiestadt.ch/,.es-card,static,no,4d375b70e349511c503d64a2a9e3ada23ca44b761e43c459d648516a79d73e8a
 "EVP Bezirk Horgen",yes,0,https://www.evpzh.ch/sektionen/bezirksparteien/bezirk-horgen,.frame,static,no,421b9d91d7b8d704e30ec6191ded49b4a831e725257b09dde110440122653bb2
 "EVP Kanton Zürich",yes,0,https://www.evpzh.ch/aktuell/news,.article,static,no,de673d41b374a1358ccfc2d8c1dd391d29adcc4e4a4a36f0fc2e21519d22ea13
@@ -8,16 +8,16 @@ Energiestadt,yes,0,https://www.energiestadt.ch/,.es-card,static,no,4d375b70e3495
 "Gewerkschaftsbund des Kantons Zürich",yes,0,https://www.gbkz.ch/,.news-list,static,no,623587cccec5a319f49d26e37609008cd58292c2902b545abe539d48262e399c
 "GLP Bezirk Horgen",yes,0,https://bezirkhorgen.grunliberale.ch/aktuelles/medienmitteilungen/,.jet-listing-grid__item,static,yes,8a58492683c29536512d43dad42d880d9e34f8ea607c8bd4322d597cec848822
 "Grüne Bezirk Horgen",yes,0,https://gruene-bezirk-horgen.ch/,article,dynamic,no,bd7f6e2ea405da776281b24c5d768b4e9a94dcd5a3680d13d699b9bcadd0ffe8
-"Grüne Kanton Zürich",yes,0,https://gruene-zh.ch,article,dynamic,no,f732f5955d9e51500a0dda92e6ffa33d239d53e437690881395af02f5b6bb2fe
+"Grüne Kanton Zürich",yes,1,https://gruene-zh.ch,article,dynamic,no,f732f5955d9e51500a0dda92e6ffa33d239d53e437690881395af02f5b6bb2fe
 "HEV Kanton Zürich",yes,0,https://www.hev-zh.ch/,.article-listing,static,no,0cc835408293f04992b1c90628664f641aa60536f6d32c28c3532b727a078f2a
 "Mitte Bezirk Horgen",yes,0,https://zh.die-mitte.ch/bezirk-horgen/,.content,static,yes,373677a394a2e8ab871658874192b2564e59b8664ee7b15cd8a0dac9fbc80a14
-"SP Bezirk Horgen",yes,1,https://sp-bezirk-horgen.ch/aktuelles/,article,stealth,yes,55b3176a03f1ad92adbc2e131a0e7c57e035339d11a412698105a8c8f793a025
+"SP Bezirk Horgen",yes,2,https://sp-bezirk-horgen.ch/aktuelles/,article,stealth,yes,55b3176a03f1ad92adbc2e131a0e7c57e035339d11a412698105a8c8f793a025
 "Städteverband (SSV)"," yes",15,https://staedteverband.ch/,.entry-detail-link,static,no,b7dab62b4b85b9012d573b1dec7437601f5769eb02b3f7860da0e1b3379afa2b
 "SVP Bezirk Horgen",yes,0,https://svp-bezirk-horgen.ch/,article,static,yes,ca27afa35004048af12b6cf5a57467d602dbb9de5ca224f10f0bbc28acf64973
-Syna,yes,0,https://syna.ch/zuerich-schaffhausen/zhsh-aktuell,"article .uk-h3, article [property='text']",static,yes,dc6d493496c5ed0a502cd43286050512c094ae3d0b5bc43d40378a8062d91064
+Syna,yes,1,https://syna.ch/zuerich-schaffhausen/zhsh-aktuell,"article .uk-h3, article [property='text']",static,yes,dc6d493496c5ed0a502cd43286050512c094ae3d0b5bc43d40378a8062d91064
 syndicom,yes,0,https://syndicom.ch/medienstelle/,.pressrelease,static,yes,42c9dc88abec98de921c946e7d2a1c65f8d74c44c6c44e56f9db0b1b3293bda6
 "TCS Sektion Zürich",yes,0,https://www.tcs.ch/de/der-tcs/sektionen/zuerich/news.php,.listEntryObject-news,static,no,de641d3681cce45345f00be6b9c6da26660a688abe6c4cc51e1478021fdd4bec
-Unia,yes,0,https://unia.ch/de/aktuell/feed.xml,"",rss,no,fff870677515d8e81172ba2c33611e633be293100a09740d81f56b8f591ba8b5
+Unia,yes,0,https://unia.ch/de/aktuell/feed.xml,"",rss,no,470fe3c7f282e72e39624638e7f27da8097839e1cc81631863a9cf134c5eec43
 "Unternehmer-Vereinigung Bezirk Horgen",yes,0,https://www.uvh.ch/,.elementor-widget-theme-post-content,static,no,d185d13cb3d23f99d8882fbb816da01d4db1113d6ac5b23f6739d6b84178f4c4
 VCS,yes,0,https://www.verkehrsclub.ch/medien,.teaser-card,static,no,3a70a91fdbb08d9931f9cc0e03227cca0927bfcc5b1df4f949dd4ea407585208
 "Verband der Gemeindepräsidien",yes,0,https://www.gpvzh.ch/newsmedienmitteilungen,.icms-datatable-col-name,dynamic,no,42b1325ec6d49f53d430708154328b96d18803957d724687fa6734d7b2a709b5
