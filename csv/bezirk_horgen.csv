@@ -11,13 +11,13 @@ Energiestadt,yes,0,https://www.energiestadt.ch/,.es-card,static,no,4d375b70e3495
 "Grüne Kanton Zürich",yes,0,https://gruene-zh.ch,article,dynamic,no,f732f5955d9e51500a0dda92e6ffa33d239d53e437690881395af02f5b6bb2fe
 "HEV Kanton Zürich",yes,0,https://www.hev-zh.ch/,.article-listing,static,no,0cc835408293f04992b1c90628664f641aa60536f6d32c28c3532b727a078f2a
 "Mitte Bezirk Horgen",yes,0,https://zh.die-mitte.ch/bezirk-horgen/,.content,static,yes,373677a394a2e8ab871658874192b2564e59b8664ee7b15cd8a0dac9fbc80a14
-"SP Bezirk Horgen",yes,0,https://sp-bezirk-horgen.ch/aktuelles/,article,stealth,yes,55b3176a03f1ad92adbc2e131a0e7c57e035339d11a412698105a8c8f793a025
+"SP Bezirk Horgen",yes,1,https://sp-bezirk-horgen.ch/aktuelles/,article,stealth,yes,55b3176a03f1ad92adbc2e131a0e7c57e035339d11a412698105a8c8f793a025
 "Städteverband (SSV)"," yes",15,https://staedteverband.ch/,.entry-detail-link,static,no,b7dab62b4b85b9012d573b1dec7437601f5769eb02b3f7860da0e1b3379afa2b
 "SVP Bezirk Horgen",yes,0,https://svp-bezirk-horgen.ch/,article,static,yes,ca27afa35004048af12b6cf5a57467d602dbb9de5ca224f10f0bbc28acf64973
 Syna,yes,0,https://syna.ch/zuerich-schaffhausen/zhsh-aktuell,"article .uk-h3, article [property='text']",static,yes,4c9e5ee756949b7cd781a5732efef8b35ada47535d26b32b85b1398b455a03e5
 syndicom,yes,0,https://syndicom.ch/medienstelle/,.pressrelease,static,yes,42c9dc88abec98de921c946e7d2a1c65f8d74c44c6c44e56f9db0b1b3293bda6
-"TCS Sektion Zürich",yes,0,https://www.tcs.ch/de/der-tcs/sektionen/zuerich/news.php,.listEntryObject-news,static,no,de641d3681cce45345f00be6b9c6da26660a688abe6c4cc51e1478021fdd4bec
-Unia,yes,0,https://unia.ch/de/aktuell/feed.xml,"",rss,no,86dfee490ef1bd06a6935d6c3370e19a54c1ecef77c5c74ebfe6c43b07e7bbb3
+"TCS Sektion Zürich",yes,0,https://www.tcs.ch/de/der-tcs/sektionen/zuerich/news.php,.listEntryObject-news,static,no,a79ef775ed311e6e96a7d1880d1c05585aa55af72aea322082f8e2eafb957c4c
+Unia,yes,0,https://unia.ch/de/aktuell/feed.xml,"",rss,no,d59fb00bcebdbef790dd878838b50cd376aab85a07417f421845db7bcfc95328
 "Unternehmer-Vereinigung Bezirk Horgen",yes,0,https://www.uvh.ch/,.elementor-widget-theme-post-content,static,no,d185d13cb3d23f99d8882fbb816da01d4db1113d6ac5b23f6739d6b84178f4c4
 VCS,yes,0,https://www.verkehrsclub.ch/medien,.teaser-card,static,no,3a70a91fdbb08d9931f9cc0e03227cca0927bfcc5b1df4f949dd4ea407585208
 "Verband der Gemeindepräsidien",yes,0,https://www.gpvzh.ch/newsmedienmitteilungen,.icms-datatable-col-name,dynamic,no,42b1325ec6d49f53d430708154328b96d18803957d724687fa6734d7b2a709b5
