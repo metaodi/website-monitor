@@ -17,13 +17,13 @@ Energiestadt,yes,0,https://www.energiestadt.ch/,.es-card,static,no,4d375b70e3495
 Syna,yes,0,https://syna.ch/zuerich-schaffhausen/zhsh-aktuell,"article .uk-h3, article [property='text']",static,yes,4c9e5ee756949b7cd781a5732efef8b35ada47535d26b32b85b1398b455a03e5
 syndicom,yes,0,https://syndicom.ch/medienstelle/,.pressrelease,static,yes,42c9dc88abec98de921c946e7d2a1c65f8d74c44c6c44e56f9db0b1b3293bda6
 "TCS Sektion Zürich",yes,0,https://www.tcs.ch/de/der-tcs/sektionen/zuerich/news.php,.listEntryObject-news,static,no,a79ef775ed311e6e96a7d1880d1c05585aa55af72aea322082f8e2eafb957c4c
-Unia,yes,0,https://unia.ch/de/aktuell/feed.xml,"",rss,no,1ab6472ddfb9f3e200ad2cd4455d555f1cbd0f3cd333ab4465aa79486a8c1622
+Unia,yes,0,https://unia.ch/de/aktuell/feed.xml,"",rss,no,478ba12e9358c699ef7315620a1f1a89d00851614ab1e4d792a51eb798860d75
 "Unternehmer-Vereinigung Bezirk Horgen",yes,0,https://www.uvh.ch/,.elementor-widget-theme-post-content,static,no,d185d13cb3d23f99d8882fbb816da01d4db1113d6ac5b23f6739d6b84178f4c4
 VCS,yes,0,https://www.verkehrsclub.ch/medien,.teaser-card,static,no,3a70a91fdbb08d9931f9cc0e03227cca0927bfcc5b1df4f949dd4ea407585208
 "Verband der Gemeindepräsidien",yes,0,https://www.gpvzh.ch/newsmedienmitteilungen,.icms-datatable-col-name,dynamic,no,42b1325ec6d49f53d430708154328b96d18803957d724687fa6734d7b2a709b5
 "VPOD Zürich",yes,0,https://zuerich.vpod.ch/news/,".news-article:nth-child(-n+10) h4",static,no,558a68fdf5dc877c14b343c32d02e81f5c152eb184ee1bd629a789e6996c8323
 VStA,yes,0,https://www.vsta.ch/,article,static,no,5f4e255135b2d0a1461c316e6e9f0082b43cb6ae5d1ac15829c83c221e547ba1
-"Wahlarchiv Kanton Zürich",yes,1,https://www.zh.ch/de/politik-staat/wahlen-abstimmungen/wahlarchiv.zhweb-noredirect.zhweb-cache.html?keywords=wahlarchiv&filtered=false#-1409497996,body,static,no,e69cc8e0aa0ec5b8cfad6f2e88e4c5594a6ee0dcffae1e5d3620a6b5b5492a17
+"Wahlarchiv Kanton Zürich",yes,0,https://www.zh.ch/de/politik-staat/wahlen-abstimmungen/wahlarchiv.zhweb-noredirect.zhweb-cache.html?keywords=wahlarchiv&filtered=false#-1409497996,body,static,no,e69cc8e0aa0ec5b8cfad6f2e88e4c5594a6ee0dcffae1e5d3620a6b5b5492a17
 "Zimmerberg Online",no,0,https://zimmerberg.online/feed/,"",rss,no,b877574995a10c22322a8b8c7936cc71fbf9565734da4bb54792fa67ff7c6361
 "ZPZ Agenda",yes,0,https://www.zpz.ch/aktuell/agenda,"main section p",static,no,f21c8169413ab613b2bbaf365f3d1ccd9460dec2a1c1bac04ad8cdfc9cc98b29
 "ZPZ News",yes,0,https://www.zpz.ch/news,.news-container,static,no,1fc6e718f184e486ca5e0d1bd89695d0caa86f6743c406e0225fc442764e1fd2
