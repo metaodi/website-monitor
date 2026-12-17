@@ -2673,3 +2673,4 @@
 {"timestamp": "2026-12-17T17:24:27.532273+00:00", "label": "Bezirk.ch Thalwil", "url": "https://www.bezirk.ch/thalwil", "csv_source": "thalwil", "diff_preview": "+Thalwiler Handballer verabschieden sich mit Kantersieg in Festtagspause"}
 {"timestamp": "2026-12-17T19:50:56.946116+00:00", "label": "FDP Bezirk Horgen", "url": "https://www.fdp-bezirkhorgen.ch/willkommen", "csv_source": "bezirk_horgen", "diff_preview": "+FDP Bezirk Horgen nominiert Kandidierende für die Kantonsratswahlen 2027"}
 {"timestamp": "2026-12-17T20:14:20.641685+00:00", "label": "FDP Rüschlikon", "url": "https://www.fdp-rueschlikon.ch/aktuell/news", "csv_source": "rueschlikon", "diff_preview": "+Agenda"}
+{"timestamp": "2026-12-17T20:24:32.042527+00:00", "label": "FDP Thalwil", "url": "https://www.fdpthalwil.ch/aktuell/news", "csv_source": "thalwil", "diff_preview": "+Agenda"}

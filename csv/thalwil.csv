@@ -3,7 +3,7 @@ label,active,error_count,url,selector,type,proxy,hash
 "Bezirk.ch Thalwil",yes,0,https://www.bezirk.ch/thalwil,"article h2, article .text-secondary",dynamic,no,83b8f164b237ad3b52036f940e3e98083a40943eef1d9aeca532635fc76ff453
 "Digitales Amtsblatt Thalwil",yes,0,https://epublikation.ch/#!/search/publications?keyword=Thalwil&searchPeriod=LAST7DAYS,"div.app-content-center div.list-entry h2",dynamic,no,1810cb2258b4fa61ab7ed0da9aac27cfa9aebd8f24a72540c2bd827e018467ed
 "EVP Thalwil",yes,0,https://www.evp-thalwil.ch/aktuell,main,static,no,cc7335e996c02cb8d30e230ab50381db96da10668f3dc8c5e576dfe424017c7f
-"FDP Thalwil",yes,0,https://www.fdpthalwil.ch/aktuell/news,#main-content,static,yes,142f61d0607910c34480196a91e52f6b99a8aec9d09b271d2a9d8b1ce43c5eee
+"FDP Thalwil",yes,0,https://www.fdpthalwil.ch/aktuell/news,#main-content,static,yes,91a0949addc13cf862cc39246685fb0a9efa3ae815e9e6790eaa07ac3a196f11
 "Freiwilliger Schulsport Thalwil",yes,0,https://www.freiwilligerschulsport.ch/thalwil/Events,body,static,yes,63ce91c6d4abf7fab5b67309d4ed4336432e809fe81774856ef537a33bc53f54
 "GLP Thalwil",yes,0,https://bezirkhorgen.grunliberale.ch/thalwil/news/,.jet-listing-grid__item,static,no,e073614f9000b99e8b4a0ff28c472096bb40c81424c8b5e9f3a28153e3cb9145
 "Grüne Thalwil",yes,0,https://gruene-thalwil.ch,article,dynamic,no,78ef90b886e7b87e92c887a5ade1bb06bbf582a5185691510a37223266ceb813
