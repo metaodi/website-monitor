@@ -1,7 +1,7 @@
 label,active,error_count,url,selector,type,proxy,hash
 "Bezirk.ch Liveticker Thalwil",no,7,https://www.bezirk.ch/ticker/thalwiler-gemeindewahlen,.scroll-mt-24,dynamic,no,26da7b9a9cd0db4b700e95e6103de32ac6bf9b9ceba42855b57f81e78cb98733
-"Bezirk.ch Thalwil",yes,0,https://www.bezirk.ch/thalwil,"article h2, article .text-secondary",dynamic,no,62e6e924aecf3217a3b67b1f0c9df9650e5971d9703b3f2bd45ba6d5eb57bdfd
-"Digitales Amtsblatt Thalwil",yes,0,https://epublikation.ch/#!/search/publications?keyword=Thalwil&searchPeriod=LAST7DAYS,"div.app-content-center div.list-entry h2",dynamic,no,03b906d0bdc248fc5b80f22c81605c3a04ca52b56cd671f5a48ddae4735f680d
+"Bezirk.ch Thalwil",yes,0,https://www.bezirk.ch/thalwil,"article h2, article .text-secondary",dynamic,no,86e3c7a794bef1035342557ee82bf34764c1ca14397f60925901df057cffe798
+"Digitales Amtsblatt Thalwil",yes,1,https://epublikation.ch/#!/search/publications?keyword=Thalwil&searchPeriod=LAST7DAYS,"div.app-content-center div.list-entry h2",dynamic,no,03b906d0bdc248fc5b80f22c81605c3a04ca52b56cd671f5a48ddae4735f680d
 "EVP Thalwil",yes,0,https://www.evp-thalwil.ch/aktuell,main,static,no,7acf0898b677f97f08e5634f75dd7a804b2f70c158357ecdc8aefc5673ce79cd
 "FDP Thalwil",yes,0,https://www.fdpthalwil.ch/aktuell/news,#main-content,static,yes,91a0949addc13cf862cc39246685fb0a9efa3ae815e9e6790eaa07ac3a196f11
 "Freiwilliger Schulsport Thalwil",yes,0,https://www.freiwilligerschulsport.ch/thalwil/Events,body,static,yes,63ce91c6d4abf7fab5b67309d4ed4336432e809fe81774856ef537a33bc53f54
