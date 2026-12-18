@@ -1,7 +1,7 @@
 Aufruf Papier-Namenschuldbrief, lastend auf Grundbuch Rüschlikon, Grundbuch Blatt 2616, EGRID CH187340257736, Stockwerkeigentum, 1. Pfandstelle, Maximalzinsfuss von 9%
 Gerichtlicher Entscheid Kanton Zürich gegen Felix Matthias Martin Frei
 Gerichtlicher Entscheid gegen Amazing Grace Health Products (Switzerland) GmbH
-Mutation Allianz Technology SE, München, Zweigniederlassung Wallisellen, Wallisellen
+Gerichtliches Verbot, Liegenschaft Kat. Nr. SW6079, Hirzenbachstrasse 86, Zürich
 Mutation BrainX GmbH, Rüschlikon
 Mutation CSFG RE Europe S.à r.l. Class G, Luxembourg, Zweigniederlassung Freienbach, Freienbach
 Mutation Diakonie Nidelbad benvenuto AG, Rüschlikon
@@ -10,20 +10,21 @@ Mutation Fotoplast AG, Thalwil, neu Fotoplast AG in Liquidation
 Mutation Framo Immo AG, Schlatt-Haslen
 Mutation Framo Invest AG, Schlatt-Haslen
 Mutation Frenki Garage GmbH, Rüschlikon, neu Frenki Garage GmbH in Liquidation
+Mutation Greenings, Binningen
 Mutation INHOLD European Properties S.à r.l., Luxemburg, Zweigniederlassung Freienbach, Freienbach
 Mutation Intesa Sanpaolo Wealth Management SA, succursale de Zurich, Zürich
 Mutation Kleintierpraxis Leu AG, Rüschlikon, neu Vivavet Parkside AG
 Mutation NAD Holding AG, Engelberg
 Mutation Pensionskasse der Julius Bär Gruppe, Luzern
-Mutation Prägebüro GmbH, Zürich, neu Prägebüro AG
-Mutation RSH Consulting GmbH, Adliswil, neu Zürich
 Mutation Rockstar Capital AG, Wollerau
 Mutation SBS Coaching & Consulting GmbH, Rüschlikon, neu Sylvia Beasley-Suffolk GmbH
+Mutation Schweizerische Stiftung für Edelsteinforschung, Basel
+Mutation Semedy AG, Zug
 Mutation Swiss Life AG, Zürich
-Mutation Takeda Pharmaceuticals International AG, Opfikon
+Mutation Trustex Treuhand AG, Zürich
 Mutation Underwriting Exchange AG, Zürich, neu Rüschlikon
 Mutation Verein "Verkehrsdrehscheibe Schweiz", Basel
-Mutation Wohlfahrtsfonds der Bank Julius Bär & Co AG, Zürich
+Mutation Walzwerk Land AG, Münchenstein
 Mutation Zusatzkasse der Julius Bär Gruppe, Luzern
 Neueintragung Montes Board Advisory AG, Zürich
 Neueintragung SHEtri, Zürich
