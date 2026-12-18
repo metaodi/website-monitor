@@ -5,7 +5,6 @@
 13
 14
 15
-17. Dez. 2026 22:57
 2
 3
 4
@@ -32,6 +31,7 @@ JA
 JA Parole
 Jonduri Baumgartner
 Kantons- und Regierungsratswahlen: Legen Sie die Liste 7 ein am 4. April 2027!
+Keine bevorstehenden Termine
 Kilchberg
 Mitglied werden
 Natasa Golic
@@ -48,7 +48,6 @@ Susanne Albrecht
 Termine
 Thalwil
 Verjüngte Kantonsratsliste der EVP Bezirk Horgen
-Weihnachtsessen
 Wädenswil
 zu Budget und Steuerfuss 11%
 zum Budget 2027
