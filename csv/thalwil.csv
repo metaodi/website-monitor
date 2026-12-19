@@ -1,6 +1,6 @@
 label,active,error_count,url,selector,type,proxy,hash
 "Bezirk.ch Liveticker Thalwil",no,7,https://www.bezirk.ch/ticker/thalwiler-gemeindewahlen,.scroll-mt-24,dynamic,no,26da7b9a9cd0db4b700e95e6103de32ac6bf9b9ceba42855b57f81e78cb98733
-"Bezirk.ch Thalwil",yes,0,https://www.bezirk.ch/thalwil,"article h2, article .text-secondary",dynamic,no,7c86c9197953a87e1dd73654cc1462729b2ac92cc820a1986d6d4b674fb1fcf7
+"Bezirk.ch Thalwil",yes,0,https://www.bezirk.ch/thalwil,"article h2, article .text-secondary",dynamic,no,62e6e924aecf3217a3b67b1f0c9df9650e5971d9703b3f2bd45ba6d5eb57bdfd
 "Digitales Amtsblatt Thalwil",yes,0,https://epublikation.ch/#!/search/publications?keyword=Thalwil&searchPeriod=LAST7DAYS,"div.app-content-center div.list-entry h2",dynamic,no,f9f0a28f69766944fd75cd5fff94402a0018ebf6fb4f10e56f21f309b94f51cb
 "EVP Thalwil",yes,0,https://www.evp-thalwil.ch/aktuell,main,static,no,7acf0898b677f97f08e5634f75dd7a804b2f70c158357ecdc8aefc5673ce79cd
 "FDP Thalwil",yes,0,https://www.fdpthalwil.ch/aktuell/news,#main-content,static,yes,91a0949addc13cf862cc39246685fb0a9efa3ae815e9e6790eaa07ac3a196f11
