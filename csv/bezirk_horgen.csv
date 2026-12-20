@@ -1,18 +1,18 @@
 label,active,error_count,url,selector,type,proxy,hash
 "AL Zürich",yes,0,https://al-zh.ch/blog/,.post,static,no,2bf9f13772415408f1a09dbb8ddd323708c3c22ce56175ce6002346d98c1d0c7
-Bezirk.ch,yes,0,https://www.bezirk.ch/,"article h2, article .text-secondary",dynamic,no,b25aa286a705eb0aadf1a19c705b8ecbcad56311beb4375454c950150a47c80b
+Bezirk.ch,yes,0,https://www.bezirk.ch/,"article h2, article .text-secondary",dynamic,no,1ebb9209417a065ac35d5d5622b74c30b3d4bade8352323573eb002a8eb13f10
 Energiestadt,yes,0,https://www.energiestadt.ch/,.es-card,static,no,4d375b70e349511c503d64a2a9e3ada23ca44b761e43c459d648516a79d73e8a
 "EVP Bezirk Horgen",yes,0,https://www.evpzh.ch/sektionen/bezirksparteien/bezirk-horgen,.frame,static,no,421b9d91d7b8d704e30ec6191ded49b4a831e725257b09dde110440122653bb2
 "EVP Kanton Zürich",yes,0,https://www.evpzh.ch/aktuell/news,.article,static,no,de673d41b374a1358ccfc2d8c1dd391d29adcc4e4a4a36f0fc2e21519d22ea13
 "FDP Bezirk Horgen",yes,0,https://www.fdp-bezirkhorgen.ch/willkommen,.article,static,yes,a57c7327ef9e519820b108976bc59ff9f2f19e3d5764b69fe0f6487f7a8bd645
 "Gewerkschaftsbund des Kantons Zürich",yes,0,https://www.gbkz.ch/,.news-list,static,no,623587cccec5a319f49d26e37609008cd58292c2902b545abe539d48262e399c
 "GLP Bezirk Horgen",yes,0,https://bezirkhorgen.grunliberale.ch/aktuelles/medienmitteilungen/,.jet-listing-grid__item,static,yes,a8c8a0cc9c37783e7a3e37d3e40905a48ba631ea07175a1c6165b4f1f43a7c62
-"Grüne Bezirk Horgen",yes,1,https://gruene-bezirk-horgen.ch/,article,dynamic,no,bd7f6e2ea405da776281b24c5d768b4e9a94dcd5a3680d13d699b9bcadd0ffe8
-"Grüne Kanton Zürich",yes,3,https://gruene-zh.ch,article,dynamic,no,c38b473684f49c8a7b20ae176657d53f515027c9f11a8ece3d5f3d5cb63cb403
+"Grüne Bezirk Horgen",yes,2,https://gruene-bezirk-horgen.ch/,article,dynamic,no,bd7f6e2ea405da776281b24c5d768b4e9a94dcd5a3680d13d699b9bcadd0ffe8
+"Grüne Kanton Zürich",yes,0,https://gruene-zh.ch,article,dynamic,no,c38b473684f49c8a7b20ae176657d53f515027c9f11a8ece3d5f3d5cb63cb403
 "HEV Kanton Zürich",yes,0,https://www.hev-zh.ch/,.article-listing,static,no,0cc835408293f04992b1c90628664f641aa60536f6d32c28c3532b727a078f2a
 "Mitte Bezirk Horgen",yes,0,https://zh.die-mitte.ch/bezirk-horgen/,.content,static,yes,373677a394a2e8ab871658874192b2564e59b8664ee7b15cd8a0dac9fbc80a14
 "SP Bezirk Horgen",yes,0,https://sp-bezirk-horgen.ch/aktuelles/,article,stealth,yes,55b3176a03f1ad92adbc2e131a0e7c57e035339d11a412698105a8c8f793a025
-"Städteverband (SSV)"," yes",15,https://staedteverband.ch/,.entry-detail-link,static,no,b7dab62b4b85b9012d573b1dec7437601f5769eb02b3f7860da0e1b3379afa2b
+"Städteverband (SSV)"," yes",16,https://staedteverband.ch/,.entry-detail-link,static,no,b7dab62b4b85b9012d573b1dec7437601f5769eb02b3f7860da0e1b3379afa2b
 "SVP Bezirk Horgen",yes,0,https://svp-bezirk-horgen.ch/,article,static,yes,ca27afa35004048af12b6cf5a57467d602dbb9de5ca224f10f0bbc28acf64973
 Syna,yes,0,https://syna.ch/zuerich-schaffhausen/zhsh-aktuell,"article .uk-h3, article [property='text']",static,yes,4c9e5ee756949b7cd781a5732efef8b35ada47535d26b32b85b1398b455a03e5
 syndicom,yes,0,https://syndicom.ch/medienstelle/,.pressrelease,static,yes,7395ca6298709882b6594e33e3a18f311c286373c18836e96dedbf453cf40a38
@@ -24,6 +24,6 @@ VCS,yes,0,https://www.verkehrsclub.ch/medien,.teaser-card,static,no,3a70a91fdbb0
 "VPOD Zürich",yes,0,https://zuerich.vpod.ch/news/,".news-article:nth-child(-n+10) h4",static,no,307a7aee788350456479d78a6e68f3f299fb6602069fb4a6a8df4ab186b52210
 VStA,yes,0,https://www.vsta.ch/,article,static,no,5f4e255135b2d0a1461c316e6e9f0082b43cb6ae5d1ac15829c83c221e547ba1
 "Wahlarchiv Kanton Zürich",yes,0,https://www.zh.ch/de/politik-staat/wahlen-abstimmungen/wahlarchiv.zhweb-noredirect.zhweb-cache.html?keywords=wahlarchiv&filtered=false#-1409497996,body,static,no,e69cc8e0aa0ec5b8cfad6f2e88e4c5594a6ee0dcffae1e5d3620a6b5b5492a17
-"Zimmerberg Online",no,0,https://zimmerberg.online/feed/,"",rss,no,b877574995a10c22322a8b8c7936cc71fbf9565734da4bb54792fa67ff7c6361
+"Zimmerberg Online",no,1,https://zimmerberg.online/feed/,"",rss,no,b877574995a10c22322a8b8c7936cc71fbf9565734da4bb54792fa67ff7c6361
 "ZPZ Agenda",yes,0,https://www.zpz.ch/aktuell/agenda,"main section p",static,no,f21c8169413ab613b2bbaf365f3d1ccd9460dec2a1c1bac04ad8cdfc9cc98b29
-"ZPZ News",yes,1,https://www.zpz.ch/news,.news-container,static,no,1fc6e718f184e486ca5e0d1bd89695d0caa86f6743c406e0225fc442764e1fd2
+"ZPZ News",yes,0,https://www.zpz.ch/news,.news-container,static,no,1fc6e718f184e486ca5e0d1bd89695d0caa86f6743c406e0225fc442764e1fd2
