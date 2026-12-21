@@ -2698,3 +2698,5 @@
 {"timestamp": "2026-12-21T13:27:16.544415+00:00", "label": "Thalwil informiert", "url": "https://www.thalwil.ch/aktuellesinformationen", "csv_source": "thalwil", "diff_preview": "+21.12.2026\n+Neues Raumreservationssystem der Gemeinde Thalwil"}
 {"timestamp": "2026-12-21T18:16:54.761708+00:00", "label": "Bezirk.ch Rüschlikon", "url": "https://www.bezirk.ch/rueschlikon", "csv_source": "rueschlikon", "diff_preview": "+Zwei Geheimtipps für Weinfans"}
 {"timestamp": "2026-12-21T18:26:41.671313+00:00", "label": "Bezirk.ch Thalwil", "url": "https://www.bezirk.ch/thalwil", "csv_source": "thalwil", "diff_preview": "+Zwei Geheimtipps für Weinfans"}
+{"timestamp": "2026-12-21T18:52:28.476858+00:00", "label": "Bezirk.ch", "url": "https://www.bezirk.ch/", "csv_source": "bezirk_horgen", "diff_preview": "+Zwei Geheimtipps für Weinfans"}
+{"timestamp": "2026-12-21T18:51:00.078978+00:00", "label": "FDP Bezirk Horgen", "url": "https://www.fdp-bezirkhorgen.ch/willkommen", "csv_source": "bezirk_horgen", "diff_preview": "+13.\n+FDP Bezirk Horgen wählt Benny Schenk zum neuen Präsidenten\n+JAN\n+Regierungsratswahlen 2027: Wahlpodium\n+Serata, Thalwil\n+map-marker_events"}
