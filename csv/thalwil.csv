@@ -1,12 +1,12 @@
 label,active,error_count,url,selector,type,proxy,hash
 "Bezirk.ch Liveticker Thalwil",no,8,https://www.bezirk.ch/ticker/thalwiler-gemeindewahlen,.scroll-mt-24,dynamic,no,26da7b9a9cd0db4b700e95e6103de32ac6bf9b9ceba42855b57f81e78cb98733
 "Bezirk.ch Thalwil",yes,0,https://www.bezirk.ch/thalwil,"article h2, article .text-secondary",dynamic,no,e012d62cd3f295654e5648a8b22c6a31bb2a89ac5fc002ff1605f93a544ea5c5
-"Digitales Amtsblatt Thalwil",yes,1,https://epublikation.ch/#!/search/publications?keyword=Thalwil&searchPeriod=LAST7DAYS,"div.app-content-center div.list-entry h2",dynamic,no,56a1dbc38519279b5859d82babeb0f74dbd9cb0cd21c24116bad93d0802ca1e1
+"Digitales Amtsblatt Thalwil",yes,0,https://epublikation.ch/#!/search/publications?keyword=Thalwil&searchPeriod=LAST7DAYS,"div.app-content-center div.list-entry h2",dynamic,no,9551efa6969232990eb80e6347e9820f5fd3ba9afdea1a7ff25b39319d687c59
 "EVP Thalwil",yes,0,https://www.evp-thalwil.ch/aktuell,main,static,no,7acf0898b677f97f08e5634f75dd7a804b2f70c158357ecdc8aefc5673ce79cd
 "FDP Thalwil",yes,0,https://www.fdpthalwil.ch/aktuell/news,#main-content,static,yes,c0aeeae6e7363425d55dc5c42b1ebc85219fbfe8a5f7fb9029484d6a93e6d13f
 "Freiwilliger Schulsport Thalwil",yes,0,https://www.freiwilligerschulsport.ch/thalwil/Events,body,static,yes,63ce91c6d4abf7fab5b67309d4ed4336432e809fe81774856ef537a33bc53f54
 "GLP Thalwil",yes,0,https://bezirkhorgen.grunliberale.ch/thalwil/news/,.jet-listing-grid__item,static,no,e073614f9000b99e8b4a0ff28c472096bb40c81424c8b5e9f3a28153e3cb9145
-"Grüne Thalwil",yes,0,https://gruene-thalwil.ch,article,dynamic,no,78ef90b886e7b87e92c887a5ade1bb06bbf582a5185691510a37223266ceb813
+"Grüne Thalwil",yes,1,https://gruene-thalwil.ch,article,dynamic,no,78ef90b886e7b87e92c887a5ade1bb06bbf582a5185691510a37223266ceb813
 "HEV TRO",yes,0,https://www.hev-tro.ch/,.article-listing,static,no,0cc835408293f04992b1c90628664f641aa60536f6d32c28c3532b727a078f2a
 "HGV Thalwil",yes,0,https://hgv-thalwil.ch/news/,.el-item,static,no,df08e56c05230ffa240b3c312c9b6a3d488c968a78255ea48b1aa305927e3de5
 "Ludiquartier lebt",yes,0,https://www.ludibadi.ch/aktuell.html,.el-content,static,no,d0224abed89b7c7e174a61ac50ac098748ac69923fee5ef9102faddbb9f77ba3
