@@ -1,5 +1,5 @@
 label,active,error_count,url,selector,type,proxy,hash
-"AL Zürich",yes,1,https://al-zh.ch/blog/,.post,static,no,2bf9f13772415408f1a09dbb8ddd323708c3c22ce56175ce6002346d98c1d0c7
+"AL Zürich",yes,0,https://al-zh.ch/blog/,.post,static,no,2bf9f13772415408f1a09dbb8ddd323708c3c22ce56175ce6002346d98c1d0c7
 Bezirk.ch,yes,0,https://www.bezirk.ch/,"article h2, article .text-secondary",dynamic,no,762665e3a32c2e57853ada62b0d8b39ffcb0e7b6e7af7df316386e4c024c58fa
 Energiestadt,yes,0,https://www.energiestadt.ch/,.es-card,static,no,4d375b70e349511c503d64a2a9e3ada23ca44b761e43c459d648516a79d73e8a
 "EVP Bezirk Horgen",yes,0,https://www.evpzh.ch/sektionen/bezirksparteien/bezirk-horgen,.frame,static,no,421b9d91d7b8d704e30ec6191ded49b4a831e725257b09dde110440122653bb2
