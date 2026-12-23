@@ -8,29 +8,23 @@ Gerichtlicher Entscheid gegen rjcons gmbh
 Handänderung - , Arth
 Konkurspublikation/Schuldenruf LaKi GmbH
 Konkurspublikation/Schuldenruf Martin Alfred Klöti
-Liquidationsschuldenruf Fotoplast AG in Liquidation
-Liquidationsschuldenruf KölliBeck AG in Liquidation
 Liquidationsschuldenruf trueLedger AG in Liquidation
-Mutation Also Mobility Europe GmbH, Zug
 Mutation Bank Vontobel AG, Zürich
 Mutation Banque Internationale à Luxembourg (Suisse) SA, Zürich
 Mutation Baumeler Leitungsbau AG, Buchrain
 Mutation Beauty2Go St. Gallen GmbH, St. Gallen
 Mutation Curea Elektro AG, Landquart
 Mutation EBD Rechtsanwälte AG, Zürich
-Mutation Elektro-Scherzinger AG, Zürich
 Mutation FINAD AG, Zürich
-Mutation Gemeindebibliothek Rosengarten, Thalwil
-Mutation IT-CleverNet GmbH, Möriken-Wildegg, neu IT-CleverNet GmbH in Liquidation
-Mutation Illycafé AG, Thalwil
+Mutation Genossenschaft Unterdorf, altersgerechte Wohnungen Aeugst am Albis, Aeugst am Albis
 Mutation Infront Sports & Media AG, Zug
 Mutation Intesa Sanpaolo Wealth Management SA, succursale de Zurich, Zürich
 Mutation J.P. Morgan Securities plc, London, Zweigniederlassung Zürich, Zürich
-Mutation KPMG Tax & Legal Services AG, Zürich
 Mutation LAVF Holding AG, Zollikon
 Mutation LMB Möbel GmbH, Thalwil, neu St. Margrethen
+Mutation LeaseTeq AG, Zürich
 Mutation Luxury Food GmbH, Zug
-Mutation MZK Capital GmbH, Thalwil, neu MZK Collection GmbH
+Mutation Lüönd AG, Zürich
 Mutation Moleculr GmbH, Thalwil
 Mutation NR Partner Production GmbH, Eglisau, neu Thalwil
 Mutation Primus Property Invest AG, Zürich
@@ -49,7 +43,7 @@ Mutation YPO Gold Zurich Chapter, Zürich
 Mutation Zentrum Choisy Bern GmbH, Bern
 Mutation bona care gmbh, Wohlen bei Bern
 Mutation pro re gmbh, Feusisberg
-Mutation trueLedger AG, Zürich, neu trueLedger AG in Liquidation, Thalwil
+Mutation sapuro AG, Wädenswil
 Neueintragung Montes Board Advisory AG, Zürich
 Neueintragung Schwimmschule SwimSwim Jasmine Kölliker Brioche, Horgen
 Todesanzeige – Gabriella Pasztor-Nyitrai, Thalwil
@@ -58,3 +52,4 @@ Todesanzeige – Monika Margrit Gruber-Imfeld, Thalwil
 Todesanzeige – Susanne Yvonne Derungs-Rathmann, Thalwil
 Vorladung Friedensrichteramt, Cham
 Vorläufige Konkursanzeige Kurt Schnurrenberger, ausgeschlagene Erbschaft
+Vorläufige Konkursanzeige Novus Retail GmbH
