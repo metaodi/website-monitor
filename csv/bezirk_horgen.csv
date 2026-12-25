@@ -1,6 +1,6 @@
 label,active,error_count,url,selector,type,proxy,hash
 "AL Zürich",yes,0,https://al-zh.ch/blog/,.post,static,no,2bf9f13772415408f1a09dbb8ddd323708c3c22ce56175ce6002346d98c1d0c7
-Bezirk.ch,yes,0,https://www.bezirk.ch/,"article h2, article .text-secondary",dynamic,no,ab08f0bcbabd2b81b2bf42482ad5fb620113919377d80d52035fc49c220ee415
+Bezirk.ch,yes,0,https://www.bezirk.ch/,"article h2, article .text-secondary",dynamic,no,46535615cee782075b658fc8f56702672a8c41f98847eda842b65c9fc92bda1e
 Energiestadt,yes,0,https://www.energiestadt.ch/,.es-card,static,no,4d375b70e349511c503d64a2a9e3ada23ca44b761e43c459d648516a79d73e8a
 "EVP Bezirk Horgen",yes,0,https://www.evpzh.ch/sektionen/bezirksparteien/bezirk-horgen,.frame,static,no,421b9d91d7b8d704e30ec6191ded49b4a831e725257b09dde110440122653bb2
 "EVP Kanton Zürich",yes,0,https://www.evpzh.ch/aktuell/news,.article,static,no,de673d41b374a1358ccfc2d8c1dd391d29adcc4e4a4a36f0fc2e21519d22ea13
@@ -23,7 +23,7 @@ VCS,yes,0,https://www.verkehrsclub.ch/medien,.teaser-card,static,no,a4487391ae3f
 "Verband der Gemeindepräsidien",yes,0,https://www.gpvzh.ch/newsmedienmitteilungen,.icms-datatable-col-name,dynamic,no,42b1325ec6d49f53d430708154328b96d18803957d724687fa6734d7b2a709b5
 "VPOD Zürich",yes,0,https://zuerich.vpod.ch/news/,".news-article:nth-child(-n+10) h4",static,no,307a7aee788350456479d78a6e68f3f299fb6602069fb4a6a8df4ab186b52210
 VStA,yes,0,https://www.vsta.ch/,article,static,no,5f4e255135b2d0a1461c316e6e9f0082b43cb6ae5d1ac15829c83c221e547ba1
-"Wahlarchiv Kanton Zürich",yes,0,https://www.zh.ch/de/politik-staat/wahlen-abstimmungen/wahlarchiv.zhweb-noredirect.zhweb-cache.html?keywords=wahlarchiv&filtered=false#-1409497996,body,static,no,e69cc8e0aa0ec5b8cfad6f2e88e4c5594a6ee0dcffae1e5d3620a6b5b5492a17
+"Wahlarchiv Kanton Zürich",yes,1,https://www.zh.ch/de/politik-staat/wahlen-abstimmungen/wahlarchiv.zhweb-noredirect.zhweb-cache.html?keywords=wahlarchiv&filtered=false#-1409497996,body,static,no,e69cc8e0aa0ec5b8cfad6f2e88e4c5594a6ee0dcffae1e5d3620a6b5b5492a17
 "Zimmerberg Online",no,1,https://zimmerberg.online/feed/,"",rss,no,b877574995a10c22322a8b8c7936cc71fbf9565734da4bb54792fa67ff7c6361
 "ZPZ Agenda",yes,0,https://www.zpz.ch/aktuell/agenda,"main section p",static,no,f21c8169413ab613b2bbaf365f3d1ccd9460dec2a1c1bac04ad8cdfc9cc98b29
 "ZPZ News",yes,0,https://www.zpz.ch/news,.news-container,static,no,1fc6e718f184e486ca5e0d1bd89695d0caa86f6743c406e0225fc442764e1fd2
