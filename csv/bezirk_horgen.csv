@@ -1,7 +1,7 @@
 label,active,error_count,url,selector,type,proxy,hash
 "AL Zürich",yes,0,https://al-zh.ch/blog/,.post,static,no,2bf9f13772415408f1a09dbb8ddd323708c3c22ce56175ce6002346d98c1d0c7
-Bezirk.ch,yes,0,https://www.bezirk.ch/,"article h2, article .text-secondary",dynamic,no,f39d8e4e55425d27e3361f064d622926fac6a70ddf60dcd3b1bda53bf3585f18
-Energiestadt,yes,0,https://www.energiestadt.ch/,.es-card,static,no,4d375b70e349511c503d64a2a9e3ada23ca44b761e43c459d648516a79d73e8a
+Bezirk.ch,yes,0,https://www.bezirk.ch/,"article h2, article .text-secondary",dynamic,no,6589ddc934603e34315dd50a2919cc2bfd3bb3fbb398290a551e0eaa77af9d16
+Energiestadt,yes,1,https://www.energiestadt.ch/,.es-card,static,no,4d375b70e349511c503d64a2a9e3ada23ca44b761e43c459d648516a79d73e8a
 "EVP Bezirk Horgen",yes,0,https://www.evpzh.ch/sektionen/bezirksparteien/bezirk-horgen,.frame,static,no,421b9d91d7b8d704e30ec6191ded49b4a831e725257b09dde110440122653bb2
 "EVP Kanton Zürich",yes,0,https://www.evpzh.ch/aktuell/news,.article,static,no,de673d41b374a1358ccfc2d8c1dd391d29adcc4e4a4a36f0fc2e21519d22ea13
 "FDP Bezirk Horgen",yes,0,https://www.fdp-bezirkhorgen.ch/willkommen,.article,static,yes,525eb8ae23f735b806fe43005d00b3b868bca15a7396ba4000cb604488a7ac1c
@@ -14,7 +14,7 @@ Energiestadt,yes,0,https://www.energiestadt.ch/,.es-card,static,no,4d375b70e3495
 "SP Bezirk Horgen",yes,0,https://sp-bezirk-horgen.ch/aktuelles/,article,stealth,yes,55b3176a03f1ad92adbc2e131a0e7c57e035339d11a412698105a8c8f793a025
 "Städteverband (SSV)"," yes",16,https://staedteverband.ch/,.entry-detail-link,static,no,b7dab62b4b85b9012d573b1dec7437601f5769eb02b3f7860da0e1b3379afa2b
 "SVP Bezirk Horgen",yes,1,https://svp-bezirk-horgen.ch/,article,static,yes,ca27afa35004048af12b6cf5a57467d602dbb9de5ca224f10f0bbc28acf64973
-Syna,yes,1,https://syna.ch/zuerich-schaffhausen/zhsh-aktuell,"article .uk-h3, article [property='text']",static,yes,4c9e5ee756949b7cd781a5732efef8b35ada47535d26b32b85b1398b455a03e5
+Syna,yes,0,https://syna.ch/zuerich-schaffhausen/zhsh-aktuell,"article .uk-h3, article [property='text']",static,yes,4c9e5ee756949b7cd781a5732efef8b35ada47535d26b32b85b1398b455a03e5
 syndicom,yes,0,https://syndicom.ch/medienstelle/,.pressrelease,static,yes,2ff303113f6fd357e03a2279fd5b0edef4cbc9cd1fb96f66e337d9e1d627d475
 "TCS Sektion Zürich",yes,0,https://www.tcs.ch/de/der-tcs/sektionen/zuerich/news.php,.listEntryObject-news,static,no,a79ef775ed311e6e96a7d1880d1c05585aa55af72aea322082f8e2eafb957c4c
 Unia,yes,0,https://unia.ch/de/aktuell/feed.xml,"",rss,no,70cf9111bf14f237ce0b16ed9061706c64855f6563374f58472ea9b2e7392a81
@@ -25,5 +25,5 @@ VCS,yes,0,https://www.verkehrsclub.ch/medien,.teaser-card,static,no,a4487391ae3f
 VStA,yes,0,https://www.vsta.ch/,article,static,no,5f4e255135b2d0a1461c316e6e9f0082b43cb6ae5d1ac15829c83c221e547ba1
 "Wahlarchiv Kanton Zürich",yes,0,https://www.zh.ch/de/politik-staat/wahlen-abstimmungen/wahlarchiv.zhweb-noredirect.zhweb-cache.html?keywords=wahlarchiv&filtered=false#-1409497996,body,static,no,e69cc8e0aa0ec5b8cfad6f2e88e4c5594a6ee0dcffae1e5d3620a6b5b5492a17
 "Zimmerberg Online",no,1,https://zimmerberg.online/feed/,"",rss,no,b877574995a10c22322a8b8c7936cc71fbf9565734da4bb54792fa67ff7c6361
-"ZPZ Agenda",yes,0,https://www.zpz.ch/aktuell/agenda,"main section p",static,no,f21c8169413ab613b2bbaf365f3d1ccd9460dec2a1c1bac04ad8cdfc9cc98b29
-"ZPZ News",yes,0,https://www.zpz.ch/news,.news-container,static,no,1fc6e718f184e486ca5e0d1bd89695d0caa86f6743c406e0225fc442764e1fd2
+"ZPZ Agenda",yes,1,https://www.zpz.ch/aktuell/agenda,"main section p",static,no,f21c8169413ab613b2bbaf365f3d1ccd9460dec2a1c1bac04ad8cdfc9cc98b29
+"ZPZ News",yes,1,https://www.zpz.ch/news,.news-container,static,no,1fc6e718f184e486ca5e0d1bd89695d0caa86f6743c406e0225fc442764e1fd2
