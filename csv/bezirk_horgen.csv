@@ -27,3 +27,14 @@ VStA,yes,0,https://www.vsta.ch/,article,static,no,5f4e255135b2d0a1461c316e6e9f00
 "Zimmerberg Online",no,0,https://zimmerberg.online/feed/,"",rss,no,903208df48a311594da26098f9c1f5a7b961840cc03a708abf9c7e06ca72c70b
 "ZPZ Agenda",yes,0,https://www.zpz.ch/aktuell/agenda,"main section p",static,no,f21c8169413ab613b2bbaf365f3d1ccd9460dec2a1c1bac04ad8cdfc9cc98b29
 "ZPZ News",yes,1,https://www.zpz.ch/news,.news-container,static,no,1fc6e718f184e486ca5e0d1bd89695d0caa86f6743c406e0225fc442764e1fd2
+Kapers,yes,0,https://www.kapers.ch/de/medien.html,.accordion-item,static,no,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+Garanto,yes,0,https://www.garanto.ch/,"main#tm-main article",static,no,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+SMV,yes,0,https://www.musikzeitung.ch/basis/smv,"main#primary .Teaser__article",static,no,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+PVB,yes,0,https://pvb.ch/journal/,"a.journal__item",static,no,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+SBPV,yes,0,https://sbpv.ch/news-events/,".et_pb_ajax_pagination_container article",static,no,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+SMPV Zürich,yes,0,https://www.smpv.ch/zuerich/news/,"main#content",static,no,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+SzeneSchweiz,yes,0,https://szeneschweiz.ch/,.home-cell-post,static,no,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+Travail.Suisse,yes,0,https://www.travailsuisse.ch/de/medien/medienmitteilungen,"main.page__main article.node--type-primer-article",static,no,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+HGU,yes,0,https://www.hotelgastrounion.ch/de/hgu/,"section.content",static,no,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+Transfair,yes,0,https://www.transfair.ch/de/aktuelles,"#alle-news .c-list--blog > .list__wrapper > .list__item",static,no,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+Angestellte Schweiz,yes,0,https://angestellte.ch/medien/medienmitteilungen,"main.r-main article.c-card--teaser",static,no,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
