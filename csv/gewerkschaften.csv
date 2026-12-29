@@ -1,0 +1,12 @@
+label,active,error_count,url,selector,type,proxy,hash
+"Angestellte Schweiz",yes,0,https://angestellte.ch/medien/medienmitteilungen,"article.c-card--teaser h3.card__title",static,no,30e679829010b97e13dae7ae50f9ccbbb6484d2a98257366c25bbf341bb9a39a
+garanto,yes,0,https://www.garanto.ch/,h2.article-title,static,no,b35daae003151657ab06f4294a9f216d956d7660c4a16ab3441e07ee44952a4e
+HGU,yes,0,https://www.hotelgastrounion.ch/de/hgu/,"section.content .columns.large-8",static,no,cf84f0d8facc7f8c8b6c21ef49485d8c43d0d8690202e910fa937d3815a67d67
+kapers,yes,0,https://www.kapers.ch/de/medien.html,h2.accordion-header,static,no,f4f25001ef908b94948b6c5198a2ff55ed82052049ee2e30ea24600439cb5f92
+PVB,yes,0,https://pvb.ch/journal/,h2.teaser-journal__titel,static,no,8991b31248d26d958ce730903609bac016095b13d3af5a6f549b8eaf1eb0f406
+SBPV,yes,0,https://sbpv.ch/news-events/,"article h3.entry-title",static,no,db096837a9d62a548389e10edb5949cba5198a7c37f8cf99f00d9195aa82c810
+"SMPV Zürich",yes,0,https://www.smpv.ch/zuerich/news/,.elementor-element-34e42ce0,static,no,1e815c7d4ed93e884c328143ec30efb2ab60a806fafb7c0512b9bacb0b461269
+SMV,yes,0,https://www.musikzeitung.ch/basis/smv,"article.Teaser__article h3.entry-title",static,no,1721b7fbb38213c74bdb346cf7968574acb091e2d59579967535e7d16975402d
+SzeneSchweiz,yes,0,https://szeneschweiz.ch/,"div.home-cell-post h2",static,no,fd15c51123ba5190f3cf227d0e9e2f74f6b3576e4eab6039a9e99a3ed68980c3
+transfair,yes,0,https://www.transfair.ch/de/aktuelles,"#alle-news h3.card__heading",static,no,6db42acbd80bc60539e5b91f16840440253bd62577485dd59e29f74e59b5aa7b
+Travail.Suisse,yes,0,https://www.travailsuisse.ch/de/medien/medienmitteilungen,"article.content-item--teaser h3.content-item__title",static,no,8c554d6fbc40f2dcac314aee52e7e1ec723af453eebe79b0a37610a66a571993
