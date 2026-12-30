@@ -1,6 +1,8 @@
 Erbschaftsübernahme - Marie Rita Frey geb. Bossert, Breitenbach
 Liquidationsschuldenruf A. Jasiqi Thalwil GmbH, mit Sitz in Liestal in Liquidation
+Liquidationsschuldenruf TC Aviation AG in Liquidation
 Mutation A. Jasiqi Thalwil GmbH, mit Sitz in Liestal, Liestal, neu A. Jasiqi Thalwil GmbH, mit Sitz in Liestal in Liquidation
+Mutation AGIS Aktiengesellschaft für Informationsmanagement und -strategie, Teufen (AR)
 Mutation AVIA Autobahn-Service Forrenberg AG, Zürich, neu AVIA Autobahn-Service Forrenberg AG in Liquidation
 Mutation Accenture AG, Zürich
 Mutation Acklin Lüftungsreinigung GmbH, Thalwil, neu Acklin Haustechnik GmbH
@@ -8,18 +10,16 @@ Mutation Autocortex Investments GmbH, Zug, neu Horgen
 Mutation BELA Holding AG, Zürich
 Mutation BelArosa Hotel und BelArosa Chalet, Inhaber P. Kasper, Arosa
 Mutation Brascon Treuhand GmbH, Thalwil, neu Ebikon
+Mutation Compass Asset Management SA, Lugano
 Mutation Eco & Petrol AG, Thalwil, neu Rain
 Mutation G.ISM AG, Thalwil, neu Interlaken
 Mutation Genossenschaft Schreiner Ausbildungszentrum Zürich, Zürich
-Mutation Genossenschaft Unterdorf, altersgerechte Wohnungen Aeugst am Albis, Aeugst am Albis
 Mutation Grant Thornton Advisory AG, Zürich
 Mutation HPBrunner IT GmbH, Zürich
 Mutation IPEKYOL Immobilien GmbH, Zürich, neu Thalwil
 Mutation JC & Partners Communications AG, Thalwil, neu Zürich
 Mutation LTQuantum 1 GmbH, Zürich
-Mutation LeaseTeq AG, Zürich
 Mutation Lensio AG, Thalwil
-Mutation Lüönd AG, Zürich
 Mutation Migros Bank AG, Zürich
 Mutation Novus Retail GmbH, Thalwil, neu Novus Retail GmbH in Liquidation
 Mutation Personalvorsorgestiftung der Ringier Gruppe, Zofingen
@@ -34,7 +34,6 @@ Mutation Vida Nutrition Baluja Carbo, Thalwil, neu The Swiss Content Studio Balu
 Mutation Walter Sonanini AG, Zürich
 Mutation Zenon Therapeutics AG, Zug
 Mutation aucoma ag, Stans
-Mutation sapuro AG, Wädenswil
 Neueintragung Pentrix Bio AG, Schlieren
 Todesanzeige – Carl Christian Ganz, Thalwil
 Todesanzeige – Eckerlin Ernst Josef, Thalwil
@@ -43,4 +42,3 @@ Todesanzeige – Gerda Ruth Karrer-Link, Thalwil
 Todesanzeige – Giovanni Rotundo, Thalwil
 Todesanzeige – Heide-Marie Gertrud Malchow, Thalwil
 Todesanzeige – Leonhard Grass, Thalwil
-Vorläufige Konkursanzeige Novus Retail GmbH
